@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> This plugin was never developed, this repository only contains notes.
+
 # WordPress plugin iTix.
 
 ## To-Do
